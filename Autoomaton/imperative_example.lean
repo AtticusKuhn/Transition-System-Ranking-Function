@@ -110,7 +110,6 @@ theorem countUp_halts : (StatementToAutomaton countUp).IsFairEmpty := by
   intro r
   refine ⟨303, ?_⟩
   intro x hx
-  classical
   let i0 : Fin 1 := Fin.ofNat 1 0
   let cond : Expression 1 .bool := (bexpr| v[0] < 100)
   let body : Statement 1 := (stmt| 0 := v[0] + 1)

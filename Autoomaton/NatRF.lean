@@ -162,4 +162,9 @@ theorem finite_fairempty_iff_rankingfunction [fin : Finite S] : a.IsFairEmpty â†
   Â· intro rf
     exact isFairEmpty_of_rankingFunction (Classical.choice rf)
 
+theorem finite_fairempty_eq_rankingfunction [fin : Finite S] : a.IsFairEmpty = Nonempty (RankingFunction a) := by
+  ext
+  exact finite_fairempty_iff_rankingfunction
+
+
 #print axioms finite_completeness

@@ -9,4 +9,6 @@ import Autoomaton.succeeds
 import Autoomaton.completeness
 import Autoomaton.completeNeurons
 import Autoomaton.isNRFNeurons
-import Autoomaton.imperative_language
+import Autoomaton.imperative_single_loop
+import Autoomaton.imperative_single_loop_dsl
+import Autoomaton.imperative_single_loop_example
